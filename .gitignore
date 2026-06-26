@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+__MACOSX/
+
+# Temporary audio and generated local data
+_tmp_*.wav
+*.tmp
+data_aug/
+
+# Local outputs
+results/

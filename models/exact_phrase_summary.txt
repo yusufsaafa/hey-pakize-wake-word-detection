@@ -1,0 +1,25 @@
+Exact Phrase Model Summary
+Positive files: 149
+Negative files: 3876
+Threshold: 0.920
+
+Evaluation confusion matrix:
+[[758  17]
+ [ 21   9]]
+
+Evaluation report:
+              precision    recall  f1-score   support
+
+           0     0.9730    0.9781    0.9755       775
+           1     0.3462    0.3000    0.3214        30
+
+    accuracy                         0.9528       805
+   macro avg     0.6596    0.6390    0.6485       805
+weighted avg     0.9497    0.9528    0.9512       805
+
+
+Training-set score diagnostics:
+Min positive probability: 0.9600
+Median positive probability: 0.9960
+Max confusable negative probability: 0.2207
+99th percentile confusable probability: 0.0295

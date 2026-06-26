@@ -1,0 +1,7 @@
+En İyi Model: LogisticRegression
+Val F1: 0.3500
+
+             Model                                      Best Params  CV F1  Val F1  Val Acc  Test F1  Test Acc
+         LinearSVC                                 {'clf__C': 0.01} 0.2842  0.3036   0.8713   0.3299    0.8927
+LogisticRegression                                 {'clf__C': 0.01} 0.2911  0.3500   0.8713   0.3400    0.8911
+      RandomForest {'clf__max_depth': 10, 'clf__n_estimators': 100} 0.1365  0.2927   0.9521   0.2069    0.9620
